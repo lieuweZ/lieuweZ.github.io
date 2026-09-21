@@ -221,6 +221,29 @@ body {
     height: auto !important;
 }
 
+/* Side-by-side image row */
+.project-image-row {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    align-items: flex-start;
+    margin: 2rem 0;
+}
+
+.project-content .project-image-row img {
+    flex: 1 1 0;
+    min-width: 0;
+    max-width: 50% !important;
+    width: 50% !important;
+    height: auto !important;
+    display: block !important;
+    border-radius: 1rem;
+    box-shadow: 0 4px 32px rgba(0,0,0,0.15);
+    border: 8px solid #1a1a1a;
+    object-fit: contain;
+    margin: 0 !important;
+}
+
 .project-content ul,
 .project-content ol {
     margin-left: 30px;

@@ -1,6 +1,6 @@
 ---
 layout: project
-title: NEMO Slide & Shine
+title: NEMO Museum Slide & Shine
 category: Unity, C#
 image: /assets/images/schuif-en-schijn.png
 image_contain: true
@@ -20,7 +20,15 @@ order: 0
 
 Slide & Shine is a 2D puzzle game developed in Unity for the NEMO Science Museum. In this game, players learn through play about the principles of light reflection and subtractive colour mixing. By rotating mirrors and sliding filters into the right positions, players guide laser beams towards end targets and activate them with the required colour.
 
-The project was created by four game development students from the Amsterdam University of Applied Sciences as part of an assignment for an exhibition about game development at the NEMO Science Museum. The team went through the full development process, giving visitors an interactive look behind the scenes of game design and software engineering.
+## NEMO Exhibition
+
+The project was created by four game development students from the Amsterdam University of Applied Sciences as part of an exhibition about game development at the NEMO Science Museum. The team went through the full development process from prototyping, designing, testing and developing. This gives visitors a look how games are made.
+This project was exhibited at the NEMO Science Museum from 11 July to 25 October 2026 in the workshop lab. Read more about the exhibition here: [NEMO opent tentoonstelling over videogames: Game On](https://www.nemosciencemuseum.nl/pers/persberichten/videogames-tentoonstelling).
+
+<div class="project-image-row">
+  <img src="/assets/images/Guest%20Playing.jpg" alt="A museum visitor playing Slide &amp; Shine at NEMO Science Museum">
+  <img src="/assets/images/InfoBoard.jpg" alt="The Schuif en Schijn / Slide and Shine info board at NEMO Science Museum">
+</div>
 
 ## Core Features
 
