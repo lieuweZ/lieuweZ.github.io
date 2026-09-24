@@ -49,9 +49,9 @@ This project was exhibited at the NEMO Science Museum from 11 July to 25 October
 
 ## Level Progression
 
-The level structure follows **Kishōtenketsu**: an East Asian narrative form with four phases, also applied in level design. Introduction (*Ki*) — mirrors are introduced without distraction. Development (*Shō*) — filters are explored separately. Twist (*Ten*) — the two mechanics are combined, creating a new problem without introducing a new rule. Resolution (*Ketsu*) — the slide puzzles bring everything together in increasing complexity.
+The level structure follows **Kishōtenketsu**: an East Asian narrative form with four phases, also applied in level design. Introduction (*Ki*): mirrors are introduced without distraction. Development (*Shō*): filters are explored separately. Twist (*Ten*): the two mechanics are combined, creating a new problem without introducing a new rule. Resolution (*Ketsu*): the slide puzzles bring everything together in increasing complexity.
 
-| Level | Description |
+| Level | 
 |-------|-------------|
 | 1 | Mirrors only |
 | 2 | Filters only |
@@ -70,7 +70,7 @@ The decision to introduce filters **separately** from mirrors was a lesson learn
 
 ### 1. Subtractive Colour Filters
 
-When a laser beam passes through a filter, the RGB value is multiplied by the filter's subtractive CMY mask. A cyan filter lets green and blue through while blocking red (`new Color(0, 1, 1)`). If all colour channels drop to zero, the beam is fully absorbed and the laser stops.
+When a laser beam passes through a filter, the RGB value is multiplied by the filter's subtractive CMY mask. A cyan filter lets green and blue light through while blocking red. If all colour channels drop to zero, the beam is fully absorbed and the laser stops.
 
 ```csharp
 // LaserColorFilter.cs
@@ -139,7 +139,7 @@ public void ReceiveLight(float deltaTime, Color laserColor)
 
 ### 3. Level Manager — Registering Targets and Win Condition
 
-Each target registers itself with the LevelManager via `OnEnable` and removes itself via `OnDisable`. As soon as a target charges up and calls `OnTargetActivated`, the LevelManager checks whether **all** tracked targets are active — only then is the level considered complete.
+Each target registers itself with the LevelManager via `OnEnable` and removes itself via `OnDisable`. As soon as a target charges up and calls `OnTargetActivated`, the LevelManager checks whether **all** tracked targets are active only then is the level considered complete.
 
 ```csharp
 // LevelManager.cs

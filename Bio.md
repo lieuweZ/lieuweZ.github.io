@@ -42,7 +42,7 @@ creëren van leerzame en innovatieve games.
 
 <strong>HBO-ICT: Game Development | 2023 - heden</strong>
 
-- C# Unity & Javascript Monogame programmeren
+- programmeren in C#, Unity & Javascript Monogame 
 - Toepassen van Object-Oriented Programming (OOP)
 - Werken met Scrum en versiebeheer in gitlab
 - Game design
