@@ -32,10 +32,10 @@ We first make a paper prototype to show the idea of it, then we maked the protot
 
 ## My Contributions
 
-- **Shaking mechanic** — implemented the cocktail shaker interaction, when shaking a for a few seconds the liquids inside the shaker will mix together to create a recipe
+- **Shaking mechanic** implemented the cocktail shaker interaction, when shaking a for a few seconds the liquids inside the shaker will mix together to create a recipe
 
-- **Recipe System** — Create recipes with ingredients and liquids. The recipes and ingredients so new ingredients and recipes can be easily added. 
+- **Recipe System** Create recipes with ingredients and liquids. The recipes and ingredients so new ingredients and recipes can be easily added. 
 
-- **Recipe Matching** — After shaking check which recipe is made. Then compare it to the recipe the guest wants, if it matches the guest will be happy. if it does not match the guest will be mad.
+- **Recipe Matching** After shaking check which recipe is made. Then compare it to the recipe the guest wants, if it matches the guest will be happy. if it does not match the guest will be mad.
 
-- **Scenery** — Make the environment of the game, added assets to the game that created the atmosphere and look of the bar.
+- **Scenery** Make the environment of the game, added assets to the game that created the atmosphere and look of the bar.
