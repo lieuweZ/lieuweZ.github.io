@@ -45,7 +45,7 @@ creëren van leerzame en innovatieve games.
 - programmeren in C#, Unity & Javascript Monogame 
 - Toepassen van Object-Oriented Programming (OOP)
 - Werken met Scrum en versiebeheer in gitlab
-- Game design
+- Bedenken en toepassen van game design elementen
 
 
 

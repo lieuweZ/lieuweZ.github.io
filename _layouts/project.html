@@ -3,6 +3,7 @@ layout: default
 ---
 <article class="project-detail">
     <h2 class="project-title">{{ page.title }}</h2>
+    {% if page.subtitle %}<h3 class="project-subtitle">{{ page.subtitle }}</h3>{% endif %}
     <p class="project-meta">{{ page.category }}</p>
 
     <div class="project-content">
